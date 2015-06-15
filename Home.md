@@ -30,10 +30,18 @@ Take assessment
     4. At the end of questions, users can submit the assessment.
 
 Create assessment
-    1. Admin goes to assessment list page. And clicks a button to add assessment.
-    2. The assessment create form is displayed. Admin fills assessment name saves the assessment. (Once the assessment is created the request is redirected to add question page).
-    3. Admin can see a page 
+    1. Admin goes to assessment list page, and clicks a button to add assessment.
+    2. The assessment create form is displayed. Admin fills assessment name and saves the assessment. (Once the assessment is created the request is redirected to add/edit question page).
+    3. Admin can see a page that lists all the assessment created. Each assignment in the list have 2 action buttons: edit and questions.
+        a. edit button takes to the form to update name of the assessment.
+        b. questions button displays list of questions.
 
 Create Questions
+    1. Admin goes to question list page, and clicks a button to add question.
+    2. The assessment create form is displayed. Admin selects the type of question question to be added.
+    3. Based on the question type selected additional fields are displayed specific to the type of question.
+    4. Once the question is created the request is redirected to question list page. Each question in the list have an action button: edit.
+    5. edit button takes to the add/edit question page which displays the same form as add question page with the form fields filled.
+
 Report - Grades
 
