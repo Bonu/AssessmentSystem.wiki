@@ -1,13 +1,13 @@
 Welcome to the AssessmentSystem wiki!
 
 Assessment System is assessment creating and assessment taking tool. 
-1. user can login with username and password.
-2. admin users can create questions.
- 1. Question types: Multiple choice, true false, multiple select(choose many)
-3. admin users can add questions into assessment.
-4. students(users) can take the test.
-5. tests submitted by students are graded and the grades are displayed to the student.
- 1. grades are ratio numbers. displayed as (points scored/total points)
+1. 1. user can login with username and password.
+1. 2. admin users can create questions.
+1.  1. Question types: Multiple choice, true false, multiple select(choose many)
+1. 3. admin users can add questions into assessment.
+1. 4. students(users) can take the test.
+1. 5. tests submitted by students are graded and the grades are displayed to the student.
+1.  1. grades are ratio numbers. displayed as (points scored/total points)
  
 1. User Management
    There are 2 types of users. 
